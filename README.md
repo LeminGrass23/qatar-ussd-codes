@@ -1,2 +1,3 @@
-# qatar-ussd-codes
-Qatar USSD Codes: All Code Guides
+# Qatar USSD Codes: All Code Guides
+
+Independent guides: https://LeminGrass23.github.io/qatar-ussd-codes/
